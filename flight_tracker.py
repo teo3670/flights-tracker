@@ -207,7 +207,7 @@ def load_state():
 def run(today=None):
     first_day = (today or date.today()) + timedelta(days=1)
     origin = setting("ORIGIN", "ATH").upper()
-    max_price = number_setting("MAX_PRICE", 60, float)
+    max_price = number_setting("MAX_PRICE", 80, float)
     min_drop = number_setting("MIN_DROP", 5, float)
     min_nights = number_setting("MIN_NIGHTS", 2)
     max_nights = number_setting("MAX_NIGHTS", 7)

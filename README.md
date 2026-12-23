@@ -6,7 +6,7 @@ No keys, no accounts besides GitHub, and no packages to install (Python 3.9 or n
 ## How it works
 
 Every day GitHub Actions runs `flight_tracker.py`. It asks Ryanair for the cheapest round
-trip to every destination in the next 6 months. When something new costs €60 or less, it
+trip to every destination in the next 6 months. When something new costs €80 or less, it
 opens an issue in this repository that mentions the owner, and GitHub emails it.
 
 You hear about the same destination again only if it gets at least €5 cheaper, or if it
@@ -29,7 +29,7 @@ All optional. In the repository open Settings, Secrets and variables, Actions, V
 
 | Name | Default | Meaning |
 |---|---|---|
-| `MAX_PRICE` | 60 | Alert at or below this price in euros, both ways together |
+| `MAX_PRICE` | 80 | Alert at or below this price in euros, both ways together |
 | `MIN_DROP` | 5 | How much cheaper it must get to alert again |
 | `MIN_NIGHTS` | 2 | Shortest stay |
 | `MAX_NIGHTS` | 7 | Longest stay |
