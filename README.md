@@ -1,50 +1,47 @@
 # Flights tracker
 
-Sends a phone notification when a round trip from Athens to anywhere gets cheap.
-Plain Python 3.9 or newer, no packages to install.
+Finds cheap Ryanair round trips from Athens to anywhere and tells you by email.
+No keys, no accounts besides GitHub, and no packages to install (Python 3.9 or newer).
 
-## Where the prices come from
+## How it works
 
-Skyscanner gives its official API only to approved businesses. This script uses
-[Flights Scraper Sky](https://rapidapi.com/ntd119/api/flights-sky), an unofficial
-service that returns Skyscanner prices. It can change or stop at any time. Prices are
-estimates, so always check them on Skyscanner before booking.
+Every day GitHub Actions runs `flight_tracker.py`. It asks Ryanair for the cheapest round
+trip to every destination in the next 6 months. When something new costs €60 or less, it
+opens an issue in this repository that mentions the owner, and GitHub emails it.
 
-## Setup
+You hear about the same destination again only if it gets at least €5 cheaper, or if it
+goes above your limit and comes back.
 
-1. Create a RapidAPI account, open the link above and subscribe to the **Basic** plan
-   ($0, 50 requests per month). Copy your `X-RapidAPI-Key`.
-2. Install the [ntfy](https://ntfy.sh) app on your phone and subscribe to a topic with a
-   long random name. Topics are public to anyone who knows the name.
-3. Copy `.env.example` to `.env` and fill in `RAPIDAPI_KEY` and `NTFY_TOPIC`.
+Prices come from the search behind the Ryanair website. It is not an official API, so it
+can change without warning. Always check the final price before booking.
 
-## Run
+## Try it
 
-    python3 flight_tracker.py --test-notification   # is the phone connected?
-    python3 flight_tracker.py --dry-run             # real prices, nothing sent
-    python3 flight_tracker.py                       # the real thing
+    python3 flight_tracker.py
+    MAX_PRICE=40 python3 flight_tracker.py
 
-A dry run also spends requests from your quota.
+On your computer it only prints the deals. To send a real alert, open the Actions tab,
+choose "Track flight prices" and press "Run workflow".
 
-## Run every day for free with GitHub Actions
+## Settings
 
-In the repository open Settings, Secrets and variables, Actions:
+All optional. In the repository open Settings, Secrets and variables, Actions, Variables.
 
-* Secrets: `RAPIDAPI_KEY`, `NTFY_TOPIC`, `NTFY_TOKEN`
-* Variables (optional): `MAX_PRICE`, `MIN_DROP`, `MONTHS`, `MONTHLY_REQUESTS`
+| Name | Default | Meaning |
+|---|---|---|
+| `MAX_PRICE` | 60 | Alert at or below this price in euros, both ways together |
+| `MIN_DROP` | 5 | How much cheaper it must get to alert again |
+| `MIN_NIGHTS` | 2 | Shortest stay |
+| `MAX_NIGHTS` | 7 | Longest stay |
+| `MONTHS_AHEAD` | 6 | How many months to search, starting now |
+| `MONTHS` | empty | Search only these months, such as `2027-02,2027-03` |
 
-ntfy limits anonymous messages per IP address, and GitHub machines share addresses, so
-without a token alerts can fail with HTTP 429. Create a free account on ntfy.sh, make an
-access token in the Account page and save it as `NTFY_TOKEN`.
+## Good to know
 
-The schedule works only from the default branch. In a public repository GitHub pauses it
-after 60 days without activity, and you can turn it back on in the Actions tab.
-
-## Quota
-
-One daily check uses about 30 of the 50 free requests. The rest go to city details. Each
-extra month in `MONTHS` adds one request per run, so with two or more months run it less
-often. Local runs and GitHub Actions count separately, so avoid using both every day.
+* No email? Check that email is on for "Participating, @mentions and custom" at
+  https://github.com/settings/notifications.
+* The schedule works only from the default branch. In a public repository GitHub pauses it
+  after 60 days without activity, and you can turn it back on in the Actions tab.
 
 ## Tests
 

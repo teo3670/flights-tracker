@@ -1,0 +1,273 @@
+{
+ "arrivalAirportCategories": null,
+ "fares": [
+  {
+   "outbound": {
+    "departureAirport": {
+     "countryName": "Greece",
+     "iataCode": "ATH",
+     "name": "Athens",
+     "seoName": "athens",
+     "city": {
+      "code": "ATHENS",
+      "countryCode": "gr",
+      "name": "Athens"
+     }
+    },
+    "arrivalAirport": {
+     "countryName": "Cyprus",
+     "iataCode": "PFO",
+     "name": "Paphos",
+     "seoName": "paphos",
+     "city": {
+      "code": "PAPHOS",
+      "countryCode": "cy",
+      "name": "Paphos"
+     }
+    },
+    "departureDate": "2027-03-22T06:05:00",
+    "arrivalDate": "2027-03-22T07:40:00",
+    "price": {
+     "value": 23.49,
+     "valueMainUnit": "23",
+     "valueFractionalUnit": "49",
+     "currencyCode": "EUR",
+     "currencySymbol": "\u20ac"
+    },
+    "flightKey": "FR~ 325~ ~~ATH~03/22/2027 06:05~PFO~03/22/2027 07:40~~",
+    "flightNumber": "FR325",
+    "previousPrice": null,
+    "priceUpdated": 1798012971000
+   },
+   "inbound": {
+    "departureAirport": {
+     "countryName": "Cyprus",
+     "iataCode": "PFO",
+     "name": "Paphos",
+     "seoName": "paphos",
+     "city": {
+      "code": "PAPHOS",
+      "countryCode": "cy",
+      "name": "Paphos"
+     }
+    },
+    "arrivalAirport": {
+     "countryName": "Greece",
+     "iataCode": "ATH",
+     "name": "Athens",
+     "seoName": "athens",
+     "city": {
+      "code": "ATHENS",
+      "countryCode": "gr",
+      "name": "Athens"
+     }
+    },
+    "departureDate": "2027-03-29T12:15:00",
+    "arrivalDate": "2027-03-29T13:55:00",
+    "price": {
+     "value": 22.99,
+     "valueMainUnit": "22",
+     "valueFractionalUnit": "99",
+     "currencyCode": "EUR",
+     "currencySymbol": "\u20ac"
+    },
+    "flightKey": "FR~ 326~ ~~PFO~03/29/2027 12:15~ATH~03/29/2027 13:55~~",
+    "flightNumber": "FR326",
+    "previousPrice": null,
+    "priceUpdated": 1798012934000
+   },
+   "summary": {
+    "price": {
+     "value": 46.48,
+     "valueMainUnit": "46",
+     "valueFractionalUnit": "48",
+     "currencyCode": "EUR",
+     "currencySymbol": "\u20ac"
+    },
+    "previousPrice": null,
+    "newRoute": true,
+    "tripDurationDays": 7
+   }
+  },
+  {
+   "outbound": {
+    "departureAirport": {
+     "countryName": "Greece",
+     "iataCode": "ATH",
+     "name": "Athens",
+     "seoName": "athens",
+     "city": {
+      "code": "ATHENS",
+      "countryCode": "gr",
+      "name": "Athens"
+     }
+    },
+    "arrivalAirport": {
+     "countryName": "Malta",
+     "iataCode": "MLA",
+     "name": "Malta",
+     "seoName": "malta",
+     "city": {
+      "code": "MALTA",
+      "countryCode": "mt",
+      "name": "Malta"
+     }
+    },
+    "departureDate": "2027-03-29T09:00:00",
+    "arrivalDate": "2027-03-29T09:50:00",
+    "price": {
+     "value": 25.64,
+     "valueMainUnit": "25",
+     "valueFractionalUnit": "64",
+     "currencyCode": "EUR",
+     "currencySymbol": "\u20ac"
+    },
+    "flightKey": "FR~6028~ ~~ATH~03/29/2027 09:00~MLA~03/29/2027 09:50~~",
+    "flightNumber": "FR6028",
+    "previousPrice": null,
+    "priceUpdated": 1798012998000
+   },
+   "inbound": {
+    "departureAirport": {
+     "countryName": "Malta",
+     "iataCode": "MLA",
+     "name": "Malta",
+     "seoName": "malta",
+     "city": {
+      "code": "MALTA",
+      "countryCode": "mt",
+      "name": "Malta"
+     }
+    },
+    "arrivalAirport": {
+     "countryName": "Greece",
+     "iataCode": "ATH",
+     "name": "Athens",
+     "seoName": "athens",
+     "city": {
+      "code": "ATHENS",
+      "countryCode": "gr",
+      "name": "Athens"
+     }
+    },
+    "departureDate": "2027-04-03T05:50:00",
+    "arrivalDate": "2027-04-03T08:30:00",
+    "price": {
+     "value": 24.99,
+     "valueMainUnit": "24",
+     "valueFractionalUnit": "99",
+     "currencyCode": "EUR",
+     "currencySymbol": "\u20ac"
+    },
+    "flightKey": "FR~6044~ ~~MLA~04/03/2027 05:50~ATH~04/03/2027 08:30~~",
+    "flightNumber": "FR6044",
+    "previousPrice": null,
+    "priceUpdated": 1798013014000
+   },
+   "summary": {
+    "price": {
+     "value": 50.63,
+     "valueMainUnit": "50",
+     "valueFractionalUnit": "63",
+     "currencyCode": "EUR",
+     "currencySymbol": "\u20ac"
+    },
+    "previousPrice": null,
+    "newRoute": false,
+    "tripDurationDays": 5
+   }
+  },
+  {
+   "outbound": {
+    "departureAirport": {
+     "countryName": "Greece",
+     "iataCode": "ATH",
+     "name": "Athens",
+     "seoName": "athens",
+     "city": {
+      "code": "ATHENS",
+      "countryCode": "gr",
+      "name": "Athens"
+     }
+    },
+    "arrivalAirport": {
+     "countryName": "Italy",
+     "iataCode": "VCE",
+     "name": "Venice M.Polo",
+     "seoName": "venice",
+     "city": {
+      "code": "VENICE",
+      "countryCode": "it",
+      "macCode": "VEN",
+      "name": "Venice"
+     }
+    },
+    "departureDate": "2027-03-01T23:45:00",
+    "arrivalDate": "2027-03-02T01:05:00",
+    "price": {
+     "value": 25.64,
+     "valueMainUnit": "25",
+     "valueFractionalUnit": "64",
+     "currencyCode": "EUR",
+     "currencySymbol": "\u20ac"
+    },
+    "flightKey": "FR~5824~ ~~ATH~03/01/2027 23:45~VCE~03/02/2027 01:05~~",
+    "flightNumber": "FR5824",
+    "previousPrice": null,
+    "priceUpdated": 1798023488000
+   },
+   "inbound": {
+    "departureAirport": {
+     "countryName": "Italy",
+     "iataCode": "VCE",
+     "name": "Venice M.Polo",
+     "seoName": "venice",
+     "city": {
+      "code": "VENICE",
+      "countryCode": "it",
+      "macCode": "VEN",
+      "name": "Venice"
+     }
+    },
+    "arrivalAirport": {
+     "countryName": "Greece",
+     "iataCode": "ATH",
+     "name": "Athens",
+     "seoName": "athens",
+     "city": {
+      "code": "ATHENS",
+      "countryCode": "gr",
+      "name": "Athens"
+     }
+    },
+    "departureDate": "2027-03-06T19:45:00",
+    "arrivalDate": "2027-03-06T22:55:00",
+    "price": {
+     "value": 24.99,
+     "valueMainUnit": "24",
+     "valueFractionalUnit": "99",
+     "currencyCode": "EUR",
+     "currencySymbol": "\u20ac"
+    },
+    "flightKey": "FR~5825~ ~~VCE~03/06/2027 19:45~ATH~03/06/2027 22:55~~",
+    "flightNumber": "FR5825",
+    "previousPrice": null,
+    "priceUpdated": 1798013149000
+   },
+   "summary": {
+    "price": {
+     "value": 50.63,
+     "valueMainUnit": "50",
+     "valueFractionalUnit": "63",
+     "currencyCode": "EUR",
+     "currencySymbol": "\u20ac"
+    },
+    "previousPrice": null,
+    "newRoute": true,
+    "tripDurationDays": 5
+   }
+  }
+ ],
+ "nextPage": 1,
+ "size": 24
+}

@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  issues: write # alerts are GitHub issues
 
 concurrency: track-flights
 
@@ -17,25 +18,24 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      # state.json remembers past alerts and how many requests were used.
+      # state.json remembers which deals were already announced.
       - uses: actions/cache/restore@v4
         with:
           path: state.json
-          key: state-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: state-
+          key: ryanair-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ryanair-
 
       - run: python3 flight_tracker.py
         env:
-          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }} # created by GitHub for each run
           MAX_PRICE: ${{ vars.MAX_PRICE }}
           MIN_DROP: ${{ vars.MIN_DROP }}
+          MIN_NIGHTS: ${{ vars.MIN_NIGHTS }}
+          MAX_NIGHTS: ${{ vars.MAX_NIGHTS }}
           MONTHS: ${{ vars.MONTHS }}
-          MONTHLY_REQUESTS: ${{ vars.MONTHLY_REQUESTS }}
+          MONTHS_AHEAD: ${{ vars.MONTHS_AHEAD }}
 
       - uses: actions/cache/save@v4
-        if: always() && hashFiles('state.json') != ''
         with:
           path: state.json
-          key: state-${{ github.run_id }}-${{ github.run_attempt }}
+          key: ryanair-${{ github.run_id }}-${{ github.run_attempt }}
