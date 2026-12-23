@@ -1,0 +1,176 @@
+{
+ "data": {
+  "everywhereDestination": {
+   "context": {
+    "status": "complete",
+    "sessionId": "UNFOCUSED_SESSION_ID",
+    "totalResults": 94
+   },
+   "features": {
+    "flightsIndicative": "AVAILABLE",
+    "images": "AVAILABLE",
+    "ads": "AVAILABLE"
+   },
+   "buckets": [],
+   "results": [
+    {
+     "id": "eyJlIjoiMjk0NzU0MzciLCJzIjoiVVMifQ==",
+     "type": "LOCATION",
+     "content": {
+      "location": {
+       "id": "29475437",
+       "skyCode": "US",
+       "name": "United States",
+       "type": "Nation"
+      },
+      "flightQuotes": {
+       "cheapest": {
+        "price": "$18",
+        "direct": true
+       },
+       "direct": {
+        "price": "$18",
+        "direct": true
+       }
+      },
+      "image": {
+       "url": "https://content.skyscnr.com/12b715db2fe88a58ee57ae99b985b32a/GettyImages-153734070.jpg"
+      }
+     }
+    },
+    {
+     "id": "eyJlIjoiMjk0NzUwODUiLCJzIjoiUFIifQ==",
+     "type": "LOCATION",
+     "content": {
+      "location": {
+       "id": "29475085",
+       "skyCode": "PR",
+       "name": "Puerto Rico",
+       "type": "Nation"
+      },
+      "flightQuotes": {
+       "cheapest": {
+        "price": "$54",
+        "direct": true
+       },
+       "direct": {
+        "price": "$54",
+        "direct": true
+       }
+      },
+      "image": {
+       "url": "https://content.skyscnr.com/m/60b0a9f4bc25015a/original/Garita-Old-San-Juan.jpg"
+      }
+     }
+    },
+    {
+     "id": "eyJlIjoiMjk0NzU0MTgiLCJzIjoiU1YifQ==",
+     "type": "LOCATION",
+     "content": {
+      "location": {
+       "id": "29475418",
+       "skyCode": "SV",
+       "name": "El Salvador",
+       "type": "Nation"
+      },
+      "flightQuotes": {
+       "cheapest": {
+        "price": "$59",
+        "direct": false
+       },
+       "direct": {
+        "price": "$77",
+        "direct": true
+       }
+      },
+      "image": {
+       "url": "https://content.skyscnr.com/8f89ef4e9cc75ac6f15d0970098fa649/GettyImages-144336523.jpg"
+      }
+     }
+    },
+    {
+     "id": "eyJlIjoiMjk0NzU0MDkiLCJzIjoiQlMifQ==",
+     "type": "LOCATION",
+     "content": {
+      "location": {
+       "id": "29475409",
+       "skyCode": "BS",
+       "name": "Bahamas",
+       "type": "Nation"
+      },
+      "flightQuotes": {
+       "cheapest": {
+        "price": "$66",
+        "direct": true
+       },
+       "direct": {
+        "price": "$66",
+        "direct": true
+       }
+      },
+      "image": {
+       "url": "https://content.skyscnr.com/a5abc7ea070a8e2a6431477ca00d179e/GettyImages-147049964.jpg"
+      }
+     }
+    },
+    {
+     "id": "eyJlIjoiMjk0NzU0MzYiLCJzIjoiQ0EifQ==",
+     "type": "LOCATION",
+     "content": {
+      "location": {
+       "id": "29475436",
+       "skyCode": "CA",
+       "name": "Canada",
+       "type": "Nation"
+      },
+      "flightQuotes": {
+       "cheapest": {
+        "price": "$70",
+        "direct": false
+       },
+       "direct": {
+        "price": "$76",
+        "direct": true
+       }
+      },
+      "image": {
+       "url": "https://content.skyscnr.com/2ae02fb73aaad6e6bd4d3d3bb7d8278a/GettyImages-162384798.jpg"
+      }
+     }
+    },
+    {
+     "id": "eyJlIjoiMjk0NzU0MTkiLCJzIjoiR1QifQ==",
+     "type": "LOCATION",
+     "content": {
+      "location": {
+       "id": "29475419",
+       "skyCode": "GT",
+       "name": "Guatemala",
+       "type": "Nation"
+      },
+      "flightQuotes": {
+       "cheapest": {
+        "price": "$71",
+        "direct": false
+       },
+       "direct": {
+        "price": "$103",
+        "direct": true
+       }
+      },
+      "image": {
+       "url": "https://content.skyscnr.com/78e2f795245db5609c6ab722cdfbd590/GettyImages-87544422.jpg"
+      }
+     }
+    }
+   ]
+  },
+  "context": {
+   "status": "complete",
+   "sessionId": "UNFOCUSED_SESSION_ID",
+   "totalResults": 0
+  }
+ },
+ "status": true,
+ "message": "Successful"
+}

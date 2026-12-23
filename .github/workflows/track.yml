@@ -1,0 +1,41 @@
+name: Track flight prices
+
+on:
+  schedule:
+    - cron: "17 14 * * *" # every day at 14:17 UTC
+  workflow_dispatch: # adds a "Run workflow" button
+
+permissions:
+  contents: read
+
+concurrency: track-flights
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      # state.json remembers past alerts and how many requests were used.
+      - uses: actions/cache/restore@v4
+        with:
+          path: state.json
+          key: state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: state-
+
+      - run: python3 flight_tracker.py
+        env:
+          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          MAX_PRICE: ${{ vars.MAX_PRICE }}
+          MIN_DROP: ${{ vars.MIN_DROP }}
+          MONTHS: ${{ vars.MONTHS }}
+          MONTHLY_REQUESTS: ${{ vars.MONTHLY_REQUESTS }}
+
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('state.json') != ''
+        with:
+          path: state.json
+          key: state-${{ github.run_id }}-${{ github.run_attempt }}
